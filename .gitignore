@@ -1,0 +1,73 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# PyTorch models (large files)
+*.pth
+*.pt
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data directories (too large for git)
+data/
+data_large/
+archive/
+
+# Results and checkpoints (generated during training)
+results/
+models/checkpoints/
+
+# Gradio cache
+gradio_cached_examples/
+flagged/
+
+# Logs
+*.log
+demo.log
+wandb/
+tensorboard/
+
+# Screenshots
+*.png
+!docs/*.png
+
+# Shell scripts (user-specific)
+*.sh
