@@ -660,21 +660,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Perceptual Loss**: [Perceptual Losses for Real-Time Style Transfer](https://arxiv.org/abs/1603.08155)
 - **ImageNet**: [ImageNet Large Scale Visual Recognition Challenge](https://arxiv.org/abs/1409.0575)
 
----
 
-## 📧 Contact
-
-For questions, issues, or collaborations:
-
-- GitHub Issues: [Create an issue](https://github.com/yourusername/image-colorization/issues)
-- Email: your.email@example.com
-
----
-
-<div align="center">
-
-**Made with ❤️ for Deep Learning**
-
-⭐ Star this repo if you find it helpful!
-
-</div>
